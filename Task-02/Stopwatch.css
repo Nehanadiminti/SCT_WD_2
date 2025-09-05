@@ -1,0 +1,82 @@
+.StopWatch {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  margin: 50px auto;
+  padding: 20px;
+  max-width: 400px;
+  background-color: #f3f3f3;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#format-time {
+  font-size: 48px;
+  font-weight: bold;
+  margin: 20px 0;
+  color: #333;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.controls button {
+  flex: 1 1 45%;
+  padding: 12px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  color: white;
+}
+
+.start-button {
+  background-color: #4caf50;
+}
+
+.stop-button {
+  background-color: #f44336;
+}
+
+.reset-button {
+  background-color: #9e9e9e;
+}
+
+.lap-button {
+  background-color: #2196f3;
+}
+
+.controls button:disabled {
+  background-color: #bdbdbd;
+  cursor: not-allowed;
+}
+
+.laps {
+  text-align: left;
+}
+
+.laps h3 {
+  margin-bottom: 10px;
+  color: #555;
+}
+
+.laps ul {
+  list-style-type: none;
+  padding-left: 0;
+  max-height: 200px;
+  overflow-y: auto;
+  border-top: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.laps li {
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+  color: #333;
+}
